@@ -4,46 +4,55 @@
 
 ### Criar pasta para as Views:
 
-	**resources/views/<conceito>**
+**resources/views/<conceito>**
 
 ### Criar views de crud:
 
-	**resources/views/<conceito>/edit.blade.php**
+**resources/views/<conceito>/edit.blade.php**
 
-		View responsável por:
-			- Criar um novo conceito (Modo "create")
-			- Visualizar (somente-leitura) um conceito existente (Modo "show")
-			- Editar um conceito existente (Modo "edit")
+View responsável por:
+- Criar um novo conceito (Modo "create")
+- Visualizar (somente-leitura) um conceito existente (Modo "show")
+- Editar um conceito existente (Modo "edit")
 
-	**resources/views/<conceito>/list.blade.php**
+**resources/views/<conceito>/list.blade.php**
 
-		View responsável por listar os conceitos
-		Para cada conceito, conter ações de "Visualizar", "Editar" e "Excluir"
+View responsável por listar os conceitos
+Para cada conceito, conter ações de "Visualizar", "Editar" e "Excluir"
 
 ### Criar Model e Migration
 
-	Executar comando:
-		php artisan make:model --migration
+Executar comando:
+    php artisan make:model --migration
 
-	Implementar Scripts up e down de Migration
-	Implementar os atributos fillable
+Implementar Scripts up e down de Migration
+Implementar os atributos fillable
 
 ## Criar controller:
-	Executar comando:
-		php artisan make:controller <ConceitosController> --resource
-	Implementar ações padrões:
-		index
-		create
-		store
-		show
-		edit
-		update
-		destroy
-	Implementar ações adicionais:
-		vincular no arquivo de rotas, a rota com a ação. Por exemplo:
-		    `Route::post('units/search', 'UnitController@search');`
-	Implementar validação:
-		validator(array $data)
+
+Executar comando:
+
+    php artisan make:controller <ConceitosController> --resource
+
+Implementar ações padrões:
+
+* index
+* create
+* store
+* show
+* edit
+* update
+* destroy
+
+Implementar ações adicionais:
+
+vincular no arquivo de rotas, a rota com a ação. Por exemplo:
+
+    Route::post('units/search', 'UnitController@search');
+
+Implementar validação:
+
+    validator(array $data)
 
 ## Criar Rotas
 

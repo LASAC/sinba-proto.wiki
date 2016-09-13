@@ -30,17 +30,20 @@
 
 ## Criar controller:
 	Executar comando:
-		php artisan make:controller <ConceitosController>
+		php artisan make:controller <ConceitosController> --resource
+	Implementar ações padrões:
+		index
+		create
+		store
+		show
+		edit
+		update
+		destroy
+	Implementar ações adicionais:
+		vincular no arquivo de rotas, a rota com a ação. Por exemplo:
+		    `Route::post('units/search', 'UnitController@search');`
 	Implementar validação:
 		validator(array $data)
-	Implementar ações:
-		getIndex -> listar
-		postSearch -> buscar
-		getCreate -> retornar view de criar
-		getEdit($id) -> retornar view para editar um conceito específico
-		postEdit() -> executar update do conceito no BD
-		getShow($id) -> retornar view para visualizar um conceito específico
-		postDelete($id) -> excluir um registro do BD
 
 ## Criar Rotas
 

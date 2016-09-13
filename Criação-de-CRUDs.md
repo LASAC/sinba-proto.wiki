@@ -36,6 +36,23 @@ Executar comando (scaffold do Seeder):
 Implementar TableSeeder criado
 Fazer chamada do seeder criado no arquivo **DatabaseSeeder**
 
+Executar a migração com o Seed:
+
+    php artisan migrate --seed
+
+**Obs.0:** Caso queira rodar os comandos separadamente (primeiro o migrate, depois o seed):
+
+    php artisan migrate
+    php artisan db:seed
+
+**Obs.1:** Caso seja necessário desfazer a migração:
+
+    php artisan migrate:rollback
+
+**Obs.2:** Caso seja necessário apagar o banco de dados e recriá-lo:
+
+    php artisan migrate:reset
+
 ## Criar controller:
 
 Executar comando (O comando abaixo já cria as rotas automaticamente no arquivo de rotas):

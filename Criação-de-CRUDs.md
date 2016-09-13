@@ -23,12 +23,14 @@ Para cada conceito, conter ações de "Visualizar", "Editar" e "Excluir"
 ### Criar Model, Migration e Seeds
 
 Executar comando (scaffold da Model e do script de Migration):
+
     php artisan make:model Conceito --migration
 
 Implementar Scripts up e down de Migration
 Implementar os atributos fillable na Model
 
 Executar comando (scaffold do Seeder):
+
     php artisan make:seeder ConceitosTableSeeder
 
 Implementar TableSeeder criado

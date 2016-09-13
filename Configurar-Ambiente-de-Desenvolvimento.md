@@ -1,5 +1,3 @@
-# Configurar Ambiente de Desenvolvimento
-
 ## Pré-requisitos
 
 ## Alternativa 1: Configurar Máquina Virtual Homestead

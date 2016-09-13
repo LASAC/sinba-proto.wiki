@@ -13,4 +13,5 @@ Aqui concentra-se a documentação técnica do projeto. A a seguir, você irá e
 
 ## Desenvolvedor
 
+* Passo-a-passo para [[Configurar Ambiente de Desenvolvimento]]
 * Passo-a-passo para [[Criação de CRUDs]]

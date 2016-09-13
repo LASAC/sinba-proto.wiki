@@ -49,7 +49,7 @@ Preparar o banco de dados:
 	# criar o bd
 
 Executar migração:
-_Artisan_
+
 	php artisan migrate
 
 Rodar servidor de desenvolvimento:

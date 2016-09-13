@@ -20,17 +20,23 @@ View responsável por:
 View responsável por listar os conceitos
 Para cada conceito, conter ações de "Visualizar", "Editar" e "Excluir"
 
-### Criar Model e Migration
+### Criar Model, Migration e Seeds
 
-Executar comando:
-    php artisan make:model --migration
+Executar comando (scaffold da Model e do script de Migration):
+    php artisan make:model Conceito --migration
 
 Implementar Scripts up e down de Migration
-Implementar os atributos fillable
+Implementar os atributos fillable na Model
+
+Executar comando (scaffold do Seeder):
+    php artisan make:seeder ConceitosTableSeeder
+
+Implementar TableSeeder criado
+Fazer chamada do seeder criado no arquivo **DatabaseSeeder**
 
 ## Criar controller:
 
-Executar comando:
+Executar comando (O comando abaixo já cria as rotas automaticamente no arquivo de rotas):
 
     php artisan make:controller <ConceitosController> --resource
 
@@ -53,7 +59,3 @@ vincular no arquivo de rotas, a rota com a ação. Por exemplo:
 Implementar validação:
 
     validator(array $data)
-
-## Criar Rotas
-
-### Associar prefixo com controlador específico

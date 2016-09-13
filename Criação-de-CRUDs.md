@@ -15,7 +15,7 @@ View responsável por:
 - Visualizar (somente-leitura) um conceito existente (Modo "show")
 - Editar um conceito existente (Modo "edit")
 
-**resources/views/<conceito>/list.blade.php**
+**resources/views/conceito/list.blade.php**
 
 View responsável por listar os conceitos
 Para cada conceito, conter ações de "Visualizar", "Editar" e "Excluir"

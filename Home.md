@@ -1,6 +1,6 @@
 # Bem-vindo ao SINBA wiki!
 
-Aqui concentra-se a documentação técnica do projeto. Veja abaixo a lista de tecnologias utilizadas no projeto:
+Aqui concentra-se a documentação técnica do projeto. A a seguir, você irá encontrar a lista de tecnologias utilizadas no projeto, bem como, os recursos disponíveis no SINBA. Além disso, estão disponíveis alguns tutoriais focados aos desenvolvedores.
 
 ## Tecnologias
 
@@ -10,3 +10,7 @@ Aqui concentra-se a documentação técnica do projeto. Veja abaixo a lista de t
 ## Recursos
 
 * Internacionalização/Localização (i18n): o SINBA é projetado como multi-idiomas. Veja a documentação do Laravel Framework sobre i18n em: https://laravel.com/docs/localization
+
+## Desenvolvedor
+
+* Passo-a-passo para [[Criação de CRUDs]]

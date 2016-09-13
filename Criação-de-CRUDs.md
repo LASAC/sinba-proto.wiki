@@ -4,11 +4,11 @@
 
 ### Criar pasta para as Views:
 
-**resources/views/<conceito>**
+**resources/views/conceito**
 
 ### Criar views de crud:
 
-**resources/views/<conceito>/edit.blade.php**
+**resources/views/conceito/edit.blade.php**
 
 View responsável por:
 - Criar um novo conceito (Modo "create")

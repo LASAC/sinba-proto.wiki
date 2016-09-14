@@ -1,5 +1,9 @@
 # Roteiro para criar um CRUD
 
+## Criar links para acesso ao CRUD
+
+Em alguma view já existente, por exemplo, na **home.blade.php**, criar o link para a seção do CRUDO.
+
 ## Views
 
 ### Criar pasta para as Views:

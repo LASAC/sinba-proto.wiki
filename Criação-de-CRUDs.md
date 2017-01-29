@@ -2,7 +2,7 @@
 
 ## Criar links para acesso ao CRUD
 
-Em alguma view já existente, por exemplo, na **home.blade.php**, criar o link para a seção do CRUDO.
+Em alguma view já existente, por exemplo, na **home.blade.php**, criar o link para a seção do CRUD.
 
 ## Views
 
@@ -61,7 +61,7 @@ Executar a migração com o Seed:
 
 Executar comando (O comando abaixo já cria as rotas automaticamente no arquivo de rotas):
 
-    php artisan make:controller <ConceitosController> --resource
+    php artisan make:controller <ConceitoController> --resource
 
 Implementar ações padrões:
 

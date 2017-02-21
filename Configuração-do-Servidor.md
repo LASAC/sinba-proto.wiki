@@ -2,7 +2,13 @@
 
 ## Configurar Diretório de Armazenamento de Arquivos
 
-1. Tornar pública a pasta de armazenamento de arquivos público (fotos, avatar, etc.)
+* Instalar dependências necessárias para uso da bilioteca `laravel-excel`
+
+Executar o comando:
+
+    sudo apt-get install php-zip php-xml php-gd
+
+* Tornar pública a pasta de armazenamento de arquivos público (fotos, avatar, etc.)
 
 Executar o comando:
 

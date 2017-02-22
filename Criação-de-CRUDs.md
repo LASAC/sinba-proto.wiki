@@ -31,6 +31,7 @@ Executar comando (scaffold da Model e do script de Migration):
     php artisan make:model Conceito --migration
 
 Implementar Scripts up e down de Migration
+
 Implementar os atributos fillable na Model
 
 Executar comando (scaffold do Seeder):
@@ -38,6 +39,7 @@ Executar comando (scaffold do Seeder):
     php artisan make:seeder ConceitosTableSeeder
 
 Implementar TableSeeder criado
+
 Fazer chamada do seeder criado no arquivo **DatabaseSeeder**
 
 Executar a migração com o Seed:
@@ -73,11 +75,16 @@ Implementar ações padrões:
 * update
 * destroy
 
+Adicionar rotas do tipo Resources no arquivo de rotas (routes/web.php). Exemplo:
+
+    Route::resource('units', 'UnitController');
+
 Implementar ações adicionais:
 
-vincular no arquivo de rotas, a rota com a ação. Por exemplo:
+vincular no arquivo de rotas, a rota com a ação. Obs.: Ações adicionais devem ficar acima do comando `Route::resource`. Por exemplo:
 
     Route::post('units/search', 'UnitController@search');
+    Route::resource('units', 'UnitController');
 
 Implementar validação:
 

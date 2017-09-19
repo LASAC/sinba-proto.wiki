@@ -16,6 +16,10 @@ Aqui concentra-se a documentação técnica do projeto. A a seguir, você irá e
 * Passo-a-passo para [[Configurar Ambiente de Desenvolvimento]]
 * Passo-a-passo para [[Criação de CRUDs]]
 
+### Git Flow
+
+Nós utilizamos o `git flow` para separar a implementação de Features e a liberação de Releases, bem como para automatizar a criação das branches. Uma explicação detalhada sobre os comandos do git flow podem ser encontradas aqui: https://jeffkreeftmeijer.com/git-flow/
+
 ## Infraestrutura
 
 * Passo-a-passo para [[Configuração do Servidor]]

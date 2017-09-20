@@ -13,14 +13,18 @@ Por exemplo:
 
 * Executar comando `artisan` para criar estrutura da classe.
 
+```
     php artisan make:mail UserRegistered
+```
 
 Esse comando cria a classe em: `/app/Mail/UserRegistered.php`
 
 * Criar atributos públicos para os dados necessários para a view da blade (no arquivo recém criado).
 
+```
     // Exemplo:
     public $user;
+```
 
 * Instanciar dados no construtor
 
@@ -57,4 +61,4 @@ Esse comando cria a classe em: `/app/Mail/UserRegistered.php`
     Mail::to($recipients)->send(new UserRegistered($newUser));
 ```
 
-`Mail::to` aceita como parâmetro um `User` ou uma coleção de `User`'s.
+**Mail::to** aceita como parâmetro um `User` ou uma coleção de `User`'s.

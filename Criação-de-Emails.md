@@ -55,6 +55,26 @@ Esse comando cria a classe em: `/app/Mail/UserRegistered.php`
     }
 ```
 
+### Criar Rota de Teste
+
+Para verificar a view de e-mail durante o desenvolvimento, não há necessidade de mandar e-mails. Basta criar uma rota (passando pelo middleware `dev`) que retorna um objeto da classe Mailable sendo implementada:
+
+```
+// criar rota dentro do middleware dev
+// para que a mesma apenas fique disponível
+// em ambientes de desenvolvimento
+//Route::group(['middleware' => 'dev'], function (){
+//...
+
+    Route::get('/mailable/registered', function () {
+        $user = App\User::find(Auth::id() ?? 1);
+        return new App\Mail\UserRegistered($user);
+    });
+
+//...
+//});
+```
+
 ## Usar `Mail::to` Facade para enviar o e-mail
 
 ```
@@ -62,3 +82,6 @@ Esse comando cria a classe em: `/app/Mail/UserRegistered.php`
 ```
 
 **Mail::to** aceita como parâmetro um `User` ou uma coleção de `User`'s.
+
+* **Testar Usando o Mailtrap**:
+  * antes de colocar em produção, faça testes utilizando o Mailtrap e realize tratamentos de erro necessários.

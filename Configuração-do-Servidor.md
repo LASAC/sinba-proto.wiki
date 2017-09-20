@@ -14,3 +14,10 @@ Executar o comando:
 
     php artisan storage:link
 
+### Script de Configuração:
+
+https://github.com/LASAC/SINBA/blob/master/scripts/debian-setup.sh
+
+### Script de Update
+
+https://github.com/LASAC/SINBA/blob/master/scripts/debian-update.sh

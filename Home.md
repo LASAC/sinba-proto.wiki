@@ -6,6 +6,8 @@ Aqui concentra-se a documentação técnica do projeto. A a seguir, você irá e
 
 * **PHP 7.0** - Linguagem de Programação: Consulte a documentação do PHP em http://php.net/
 * **Laravel Framework 5.5** - Framework para desenvolvimento Web: Consulte a documentação do Laravel Framework em https://laravel.com/docs
+* **AngularJS** - Front-end JavaScript Framework: https://docs.angularjs.org/api
+* **AngularJS Material** - Framework de Componentes UI e implementação referência da Material Design Specification do Google: Consulte a documentação em https://material.angularjs.org/latest/
 
 ## Recursos
 

@@ -4,8 +4,8 @@ Aqui concentra-se a documentação técnica do projeto. A a seguir, você irá e
 
 ## Tecnologias
 
-* **PHP 5.6** - Linguagem de Programação: Consulte a documentação do PHP em http://php.net/
-* **Laravel Framework 5.3** - Framework para desenvolvimento Web: Consulte a documentação do Laravel Framework em https://laravel.com/docs
+* **PHP 7.0** - Linguagem de Programação: Consulte a documentação do PHP em http://php.net/
+* **Laravel Framework 5.5** - Framework para desenvolvimento Web: Consulte a documentação do Laravel Framework em https://laravel.com/docs
 
 ## Recursos
 

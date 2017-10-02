@@ -12,7 +12,7 @@ A seguir são apresentadas duas alternativas para configuração do ambiente de 
 
 Homestead é uma máquina virtual pré-configurada com todas as ferramentas já instaladas que a equipe do Laravel disponibilizou para os desenvolvedores.
 
-Para configurar a máquina virtual Homestead, basta seguir as instruções contidas na documentação do Laravel: https://laravel.com/docs/5.3/homestead
+Para configurar a máquina virtual Homestead, basta seguir as instruções contidas na documentação do Laravel: https://laravel.com/docs/5.5/homestead
 
 ## Passo 2: Configurar Aplicação SINBA
 

@@ -111,6 +111,7 @@ Preparar o banco de dados:
 
 	# configurar .env com informações de bd...
 	# criar o bd
+	# e.g.: para SQLite, basta mudar DB_CONNECTION para `sqlite`
 
 Executar migração:
 

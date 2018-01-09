@@ -122,6 +122,10 @@ Executar migração:
 
 	php artisan migrate
 
+Nota: caso o comando acima resulte em um erro dizendo que o banco de dados não existe. O seguinte comando resolverá o problema:
+
+	touch database/database.sqlite
+
 Rodar servidor de desenvolvimento:
 
 	# rodar o servidor (artisan, padrão porta 8000):

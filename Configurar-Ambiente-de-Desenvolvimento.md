@@ -116,9 +116,12 @@ Preparar o banco de dados:
 
 	# configurar .env com informações de bd...
 	# criar o bd
-	# e.g.: para SQLite, basta mudar DB_CONNECTION para `sqlite` e 
+	# e.g.: para SQLite, mudar DB_CONNECTION para `sqlite` e 
 	# criar um arquivo para o bd:
 	touch database/database.sqlite
+
+	# agora, se ainda não tiver, instalar php sqlite driver
+	sudo apt-get install php7.1-sqlite
 
 Executar migração:
 

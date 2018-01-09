@@ -2,7 +2,7 @@
 
 O ambiente de desenvolvimento do SINBA é baseado nas ferramentas do Laravel. Assim, a preparação do ambiente consiste em instalar os componentes necessários para se desenvolver com PHP, Laravel.
 
-Este tutorial se limita à instalação dos componentes do SINBA e dos softwares necessários para executá-lo em um ambiente controlado para desenvolvimento. O editor utilizado pelo desenvolvedor (ou a IDE), está fora do escopo tutorial. Como algumas alternativas, pode-se mencionar: *phpStorm*, *Netbeans* e *SublimeText*.
+Este tutorial se limita à instalação dos componentes do SINBA e dos softwares necessários para executá-lo em um ambiente controlado para desenvolvimento. O editor utilizado pelo desenvolvedor (ou a IDE), está fora do escopo tutorial. Como algumas alternativas, pode-se mencionar: *VSCode*, *phpStorm*, *Netbeans* e *SublimeText*.
 
 A seguir são apresentadas duas alternativas para configuração do ambiente de desenvolvimento. A primeira é baseada na configuração de uma máquina virtual, e a segunda é baseada na instalação de todos os pacotes na máquina real do desenvolvedor.
 

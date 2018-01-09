@@ -86,7 +86,7 @@ Caso seja necessário re-configurar a máquina, basta destruí-la e subi-la nova
 
 Todos os pacotes e dependências necessários para rodar tanto o ambiente de desenvolvimento quanto o software em produção são instalados por meio do gerenciador de pacotes **Composer**. Portanto, antes de executar o roteiro abaixo, apenas os seguintes pacotes devem estar instalados no computador:
 
-* PHP 7.0
+* PHP 7.1
 * Composer
 * Dependências do pacote `laravel-excel` (Detalhes em: [[Configuração do Servidor]])
 

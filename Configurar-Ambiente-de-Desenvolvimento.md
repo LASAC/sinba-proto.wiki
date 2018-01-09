@@ -116,15 +116,15 @@ Preparar o banco de dados:
 
 	# configurar .env com informações de bd...
 	# criar o bd
-	# e.g.: para SQLite, basta mudar DB_CONNECTION para `sqlite`
+	# e.g.: para SQLite, basta mudar DB_CONNECTION para `sqlite` e 
+	# criar um arquivo para o bd:
+	touch database/database.sqlite
 
 Executar migração:
 
 	php artisan migrate
 
-**Nota**: Para SQLite, caso o comando acima resulte em um erro dizendo que o banco de dados não existe. O seguinte comando resolverá o problema:
 
-	touch database/database.sqlite
 
 Rodar servidor de desenvolvimento:
 

@@ -122,7 +122,7 @@ Executar migração:
 
 	php artisan migrate
 
-Nota: caso o comando acima resulte em um erro dizendo que o banco de dados não existe. O seguinte comando resolverá o problema:
+**Nota**: Para SQLite, caso o comando acima resulte em um erro dizendo que o banco de dados não existe. O seguinte comando resolverá o problema:
 
 	touch database/database.sqlite
 

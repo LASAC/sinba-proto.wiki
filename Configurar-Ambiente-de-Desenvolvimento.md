@@ -16,20 +16,24 @@ Para configurar a máquina virtual Homestead, basta seguir as instruções conti
 
 ## Passo 2: Configurar Aplicação SINBA
 
-Garantir que a versão do `php-cli` seja a homologada para o sistema. A seguir o roteiro de como foi fazer o php-cli da box do laravel apontar para o `php7.0`:
+Garantir que a versão do `php-cli` seja a homologada para o sistema. A seguir o roteiro de como foi fazer o php-cli da box do laravel apontar para o `php7.1`:
 
 ```
 php --version
+# Caso a versão for a versão homologada, pode parar por aqui.
 which php
 ls -l /usr/bin/php
 ls -l /etc/alternatives/php
 ls -l /usr/bin/php*
 sudo rm /etc/alternatives/php
 sudo ln --help
-ln -s /usr/bin/php7.0 /etc/alternatives/php
-sudo ln -s /usr/bin/php7.0 /etc/alternatives/php
+ln -s /usr/bin/php7.1 /etc/alternatives/php
+sudo ln -s /usr/bin/php7.1 /etc/alternatives/php
 php --version
 ```
+
+Instalar dependências do pacote `laravel-excel`
+- Detalhes em: [[Configuração do Servidor]]
 
 Entrar na pasta do repositório:
 
@@ -84,6 +88,7 @@ Todos os pacotes e dependências necessários para rodar tanto o ambiente de des
 
 * PHP 7.0
 * Composer
+* Dependências do pacote `laravel-excel` (Detalhes em: [[Configuração do Servidor]])
 
 ## Roteiro para Instalação
 
